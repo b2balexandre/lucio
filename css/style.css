@@ -468,10 +468,10 @@ body.nav-open .nav-toggle span:nth-child(3) {
   object-fit: contain;
   object-position: center top;
   opacity: 1;
-  -webkit-mask-image: linear-gradient(to top, transparent 0%, #000 12%);
+  -webkit-mask-image: linear-gradient(to top, transparent 0%, #000 7%);
   -webkit-mask-repeat: no-repeat;
   -webkit-mask-composite: source-over;
-  mask-image: linear-gradient(to top, transparent 0%, #000 12%);
+  mask-image: linear-gradient(to top, transparent 0%, #000 7%);
   mask-repeat: no-repeat;
   mask-composite: add;
 }
@@ -893,6 +893,21 @@ body.nav-open .nav-toggle span:nth-child(3) {
 
 .about p + p {
   margin-top: 1rem;
+}
+
+.about__copy {
+  margin-top: 1.1rem;
+}
+
+.about__copy strong {
+  color: var(--text);
+  font-weight: 800;
+}
+
+.about__copy em {
+  color: var(--orange);
+  font-style: normal;
+  font-weight: 700;
 }
 
 .about__photos {
@@ -1531,12 +1546,12 @@ body.nav-open .nav-toggle span:nth-child(3) {
     max-height: min(72vh, 580px);
     object-position: center top;
     -webkit-mask-image:
-      linear-gradient(to top, transparent 0%, #000 14%),
-      linear-gradient(to right, transparent 0%, #000 12%, #000 100%);
+      linear-gradient(to top, transparent 0%, #000 8%),
+      linear-gradient(to right, transparent 0%, #000 4%, #000 100%);
     -webkit-mask-composite: source-in;
     mask-image:
-      linear-gradient(to top, transparent 0%, #000 14%),
-      linear-gradient(to right, transparent 0%, #000 12%, #000 100%);
+      linear-gradient(to top, transparent 0%, #000 8%),
+      linear-gradient(to right, transparent 0%, #000 4%, #000 100%);
     mask-composite: intersect;
   }
 
