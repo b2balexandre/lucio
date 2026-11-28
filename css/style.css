@@ -468,10 +468,10 @@ body.nav-open .nav-toggle span:nth-child(3) {
   object-fit: contain;
   object-position: center top;
   opacity: 1;
-  -webkit-mask-image: linear-gradient(to top, transparent 0%, #000 7%);
+  -webkit-mask-image: linear-gradient(to top, transparent 0%, #000 10%);
   -webkit-mask-repeat: no-repeat;
   -webkit-mask-composite: source-over;
-  mask-image: linear-gradient(to top, transparent 0%, #000 7%);
+  mask-image: linear-gradient(to top, transparent 0%, #000 10%);
   mask-repeat: no-repeat;
   mask-composite: add;
 }
@@ -1545,14 +1545,10 @@ body.nav-open .nav-toggle span:nth-child(3) {
     width: min(32vw, 400px);
     max-height: min(72vh, 580px);
     object-position: center top;
-    -webkit-mask-image:
-      linear-gradient(to top, transparent 0%, #000 8%),
-      linear-gradient(to right, transparent 0%, #000 4%, #000 100%);
-    -webkit-mask-composite: source-in;
-    mask-image:
-      linear-gradient(to top, transparent 0%, #000 8%),
-      linear-gradient(to right, transparent 0%, #000 4%, #000 100%);
-    mask-composite: intersect;
+    -webkit-mask-image: linear-gradient(to top, transparent 0%, #000 12%);
+    -webkit-mask-composite: source-over;
+    mask-image: linear-gradient(to top, transparent 0%, #000 12%);
+    mask-composite: add;
   }
 
   .about__grid,
